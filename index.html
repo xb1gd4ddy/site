@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Meu Primeiro Site </title>
+    <title>Titulo do Site </title>
 </head>
 
 <body>
@@ -40,41 +40,67 @@
             Este projeto marca o início da minha jornada na área de tecnologia, com foco em evolução contínua e
             construção de soluções reais.
         </article>
-        <aside>
-            <h3>Habilidades</h3>
-            <ul>HTML</ul>
-            <ul>CSS</ul>
+    </section>
+    <aside>
+        <h3>Habilidades</h3>
+        <ul>HTML</ul>
+        <ul>CSS</ul>
 
-            <ul>JavaScript</ul>
+        <ul>JavaScript</ul>
 
-        </aside>
-        <section id="Projetos">
-            <H2>Projetos</H2>
-            <article>
-                <h3>Portifólio</h3>
-                <p>Esse foi o primeiro site que desenvolvi Estudando front-end.</p>
-            </article>
-        </section>
-        <footer>
-            <p>Direitos Reservados a Elivelton Aguiar </p>
-
-            <section id="Contato">
-
-                <h2>Contato
-
-                </h2>
-                <p>Atendo a sua necessidade? Entre em contato!
-
-                </p>
-                <address>
-                    Email: <a href="mailto:elivelton.skeer@gmail.com">elivelton.skeer@gmail.com</a> <br>
-                    Telefone: <a href="tel:+5548991509124">5548991509124</a>
-                </address>
-            </section>
-        </footer>
-
+    </aside>
+    <section id="Projetos">
+        <H2>Projetos</H2>
+        <article>
+            <h3>Portifólio</h3>
+            <p>Esse foi o primeiro site que desenvolvi Estudando front-end.</p>
         </article>
     </section>
+    <footer>
+        <p>Direitos Reservados a Elivelton Aguiar </p>
+
+        <section id="Contato">
+
+            <h2>Contato
+
+            </h2>
+            <p>Atendo a sua necessidade? Entre em contato!
+
+            </p>
+            <address>
+                Email: <a href="mailto:elivelton.skeer@gmail.com">Email</a> <br>
+                Telefone: <a href="tel:+5548991509124">Fone</a>
+            </address>
+            <h2>Envie uma mensagem</h2>
+            <form action="">
+                <label for="Nome">Nome:</label>
+                <input type="text" id="Nome" name="Nome" required> <br>
+
+                <label for="Email">Email:</label>
+                <input type="email" id="Email" name="Email" required> <br>
+
+                <label for="Telefone">Telefone</label>
+                <input type="tel" id="Telefone" name="Telefone" required> <br>
+
+                <label for="Assunto">Assunto</label>
+                <select name="Assunto" id="Assunto">
+                    <option value="Orçamento">Orçamento</option>
+                    <option value="Elogio">Elogio</option>
+                    <option value="Reclamação">Reclamação</option> 
+                </select><br>
+                <label for="Mensagem">Mensagem</label>
+                <textarea name="Mensagem" id="Mensagem" cols="20" rows="5" required ></textarea> <br>
+
+                <input type="checkbox" id="Inscricao" name="Inscricao" required>
+                <label for="Inscricao"> Deseja receber uma mensagem minha?</label>
+
+                <br>
+
+                <input type="submit" value="Enviar Mensagem">
+
+            </form>
+        </section>
+    </footer>
 </body>
 
 </html>
